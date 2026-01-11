@@ -1,0 +1,8 @@
+{
+  "name": "Copy of JARVIS AI Assistant",
+  "description": "A futuristic, voice-activated AI assistant inspired by JARVIS, featuring real-time holographic visuals and a high-tech HUD interface.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
